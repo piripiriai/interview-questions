@@ -54,3 +54,5 @@
 **Why did sales double after the join?** “I'd start with one order worth $30 that contains two items. Joining to the item table gives me two rows with the same $30 total. Adding those rows reports $60. I'd count orders before and after the join, then group items by order before joining. I'd test two separate $30 orders too, because removing duplicate dollar amounts would erase a legitimate sale.”
 
 Try the [timed mock interview](https://github.com/piripiriai/mock-interview-kit) with a partner. These exercises are fictional and do not represent any employer's interview process.
+
+For a second round, pick a new prompt from the [PiriPiri AI question library](https://piripiriai.com/interview-questions) and use the [same scorecard](https://github.com/piripiriai/mock-interview-kit/blob/main/scorecard.md).
